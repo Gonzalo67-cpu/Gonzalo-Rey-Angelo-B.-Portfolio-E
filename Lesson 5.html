@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lesson 5 — CSS Selectors</title>
+  <link rel="stylesheet" href="lesson5_style.css" type="text/css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>TLE / ICT 9 — Lesson 5</h1>
+      <p class="lead">CSS Selectors (Advanced)</p>
+      <p class="meta">Quarter 2 Lesson 5</p>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="lesson4_full.html">Lesson 4</a>
+        <a href="lesson6_full.html">Lesson 6</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container content">
+    <article>
+      <h2>Lesson 5: CSS Selectors</h2>
+      <p>CSS selectors are used to “find” or “select” the HTML elements that you want to style.  
+      They allow developers to target elements and apply CSS efficiently.</p>
+
+      <h3>Types of CSS Selectors</h3>
+      <ul>
+        <li>Class Selector</li>
+        <li>Element Selector (Tag Selector)</li>
+        <li>ID Selector</li>
+        <li>Universal Selector</li>
+        <li>Group Selector</li>
+        <li>Attribute Selector</li>
+      </ul>
+
+      <h3>1. Element Selector</h3>
+      <p>Targets HTML elements by their tag names (like <code>p</code>, <code>div</code>, <code>h1</code>).</p>
+      <div class="example-box">
+<pre><code>p { line-height: 1.5; font-size: 16px; }</code></pre>
+      </div>
+
+      <h3>2. ID Selector</h3>
+      <p>The ID selector is used for one unique element, identified with a “#”.</p>
+      <div class="example-box">
+<pre><code>#header { background-color: navy; color: white; }</code></pre>
+      </div>
+
+      <h3>3. Universal Selector</h3>
+      <p>The universal selector <code>*</code> targets every HTML element on the page.</p>
+      <div class="example-box">
+<pre><code>* { margin: 0; padding: 0; box-sizing: border-box; }</code></pre>
+      </div>
+
+      <h3>4. Group Selector</h3>
+      <p>Applies the same style to multiple elements separated by commas.</p>
+      <div class="example-box">
+<pre><code>h1, h2, h3 { color: darkgreen; text-align: center; }</code></pre>
+      </div>
+
+      <h3>5. Attribute Selector</h3>
+      <p>Targets elements based on their HTML attributes.</p>
+      <div class="example-box">
+<pre><code>input[type="text"] { border: 1px solid gray; }
+input[type="submit"] { background-color: green; color: white; }</code></pre>
+      </div>
+
+      <h3>When to Use Each Selector</h3>
+      <ul>
+        <li><strong>Class selector:</strong> For styling multiple elements that share the same purpose.</li>
+        <li><strong>ID selector:</strong> For styling a unique element (e.g., header, footer).</li>
+        <li><strong>Element selector:</strong> To style all occurrences of a specific tag.</li>
+        <li><strong>Universal selector:</strong> To apply base styles (like reset margins).</li>
+        <li><strong>Group selector:</strong> When different elements share identical styles.</li>
+        <li><strong>Attribute selector:</strong> To target elements by their attributes.</li>
+      </ul>
+
+      <hr>
+      <p><em>End of Lesson 5</em></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 TLE / ICT 9 Gonzalo, Rey Angelo B.</p>
+    </div>
+  </footer>
+</body>
+</html>
